@@ -1,5 +1,7 @@
 package cat.itacademy.s01.t02.level1;
 
+import java.util.Objects;
+
 public class Product {
     private final String name;
     private double price;
@@ -20,4 +22,5 @@ public class Product {
     public void setPrice(double price) {
         this.price = price;
     }
+
 }

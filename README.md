@@ -34,3 +34,26 @@ Total sale: 1285.0 €
 Index error: Index 10 out of bounds for length 3
 java.lang.IndexOutOfBoundsException: Index 10 out of bounds for length 3
 ```
+
+## Log4j2
+
+Added Logger capabilities for comparison
+
+## Expected Outcome
+
+```shell
+Error: Per fer una venda primer has d’afegir productes
+cat.itacademy.s01.t02.level1.EmptySaleException: Per fer una venda primer has d’afegir productes
+12:31:02.309 WARN  [main] cat.itacademy.s01.t02.level1.Main - Error: Per fer una venda primer has d’afegir productes
+Total sale: 1285.0 €
+Index error: Index 10 out of bounds for length 3
+java.lang.IndexOutOfBoundsException: Index 10 out of bounds for length 3
+12:31:02.316 ERROR [main] cat.itacademy.s01.t02.level1.Main - Index error: Index 10 out of bounds for length 3
+java.lang.IndexOutOfBoundsException: Index 10 out of bounds for length 3
+    at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:100)
+    at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:106)
+    at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:302)
+    at java.base/java.util.Objects.checkIndex(Objects.java:385)
+    at java.base/java.util.ArrayList.get(ArrayList.java:427)
+    at cat.itacademy.s01.t02.level1.Main.main(Main.java:37)
+```

@@ -1,4 +1,6 @@
-# S1.02 - Java Exceptions (Level 1)
+# S1.02 - Java Exceptions
+
+## Level 1 - Excepcions personalitzades i control d’errors
 
 A small sales application that practises exception handling in Java.
 
@@ -57,3 +59,13 @@ java.lang.IndexOutOfBoundsException: Index 10 out of bounds for length 3
     at java.base/java.util.ArrayList.get(ArrayList.java:427)
     at cat.itacademy.s01.t02.level1.Main.main(Main.java:37)
 ```
+
+## Level 2 - Lectura segura des del teclat
+
+A small application that catches errors when inputing the user inputs info
+
+## What it does
+
+- Creates validation to read different types of inputs
+- Uses standard exceptions and custom ones
+- Automatic retry until valid input is entered

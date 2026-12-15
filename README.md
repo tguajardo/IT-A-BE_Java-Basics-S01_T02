@@ -4,14 +4,14 @@
 
 A small sales application that practises exception handling in Java.
 
-## What it does
+### What it does
 
 - Stores products (`name`, `price`) in a sale.
 - Calculates the total price of the sale.
 - Throws a custom `EmptySaleException` if the sale has no products.
 - Triggers and catches an `IndexOutOfBoundsException`.
 
-## Classes
+### Classes
 
 | Class | Responsibility |
 | --- | --- |
@@ -20,14 +20,14 @@ A small sales application that practises exception handling in Java.
 | `EmptySaleException` | Custom exception for an empty sale |
 | `Main` | Demonstrates the three scenarios |
 
-## Checked vs unchecked exceptions
+### Checked vs unchecked exceptions
 
 - **Checked** (subclass of `Exception`, excluding `RuntimeException`): the compiler forces you to catch it or declare it with `throws`. Use it for failures the caller is expected to recover from.
 - **Unchecked** (subclass of `RuntimeException`): the compiler does not force anything. It usually signals a programming error or a broken rule.
 
 `EmptySaleException` started as checked and was then changed to unchecked, as the exercise asks. The existing `try/catch` blocks still work.
 
-## Expected output
+### Expected output
 
 ```text
 Error: Per fer una venda primer has d’afegir productes
@@ -37,11 +37,11 @@ Index error: Index 10 out of bounds for length 3
 java.lang.IndexOutOfBoundsException: Index 10 out of bounds for length 3
 ```
 
-## Log4j2
+### Log4j2
 
 Added Logger capabilities for comparison
 
-## Expected Outcome
+### Expected Outcome
 
 ```shell
 Error: Per fer una venda primer has d’afegir productes
@@ -64,7 +64,7 @@ java.lang.IndexOutOfBoundsException: Index 10 out of bounds for length 3
 
 A small application that catches errors when inputing the user inputs info
 
-## What it does
+### What it does
 
 - Creates validation to read different types of inputs
 - Uses standard exceptions and custom ones

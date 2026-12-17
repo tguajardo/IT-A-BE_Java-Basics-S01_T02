@@ -69,3 +69,50 @@ A small application that catches errors when inputing the user inputs info
 - Creates validation to read different types of inputs
 - Uses standard exceptions and custom ones
 - Automatic retry until valid input is entered
+
+## Level 3 - Reserves en el cinema
+
+A small menu-driven application that simulates a cinema seat reservation system.
+
+### Requirements
+
+- All user inputs must be validated.
+- Reservation names cannot contain numbers.
+- A seat cannot be reserved more than once.
+- An unreserved seat cannot be cancelled.
+- The system must be resilient to invalid inputs and should not crash.
+
+### Expected Output
+
+```text
+Number of Rows: 20
+Number of Seats per Row: 20
+
+--- Cinema reservations ---
+1. Show all reserved seats
+2. Show seats by person
+3. Reserve a seat
+4. Cancel a reservation
+5. Cancel all reservations of a person
+6. Exit
+Choose an option: 3
+Row: 1
+Seat: 1
+Person name: Tomas
+Seat reserved.
+
+--- Cinema reservations ---
+1. Show all reserved seats
+2. Show seats by person
+3. Reserve a seat
+4. Cancel a reservation
+5. Cancel all reservations of a person
+6. Exit
+Choose an option: 3
+Row: Tomas
+Format error. Enter a number.
+Row: 1
+Seat: 1
+Person name: Tomas
+Error: The Seat is already reserved.
+```

@@ -58,4 +58,9 @@ public class Seat {
     public int hashCode() {
         return Objects.hash(getRow(), getSeat());
     }
+
+    @Override
+    public String toString() {
+        return "Seat[row:" + row + ", seat:" + seat + "] -> Reserved by " + personName;
+    }
 }

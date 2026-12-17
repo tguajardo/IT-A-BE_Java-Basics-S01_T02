@@ -2,7 +2,6 @@ package cat.itacademy.s01.t02.level3;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Objects;
 
 public class ReservationService {
 
@@ -11,14 +10,19 @@ public class ReservationService {
     private List<Seat> seats;
 
     public ReservationService(int totalRows, int seatsPerRow) {
-
+        if (totalRows < 1) {
+            throw new InvalidSeatException("Rows must be at least 1");
+        }
+        if (seatsPerRow < 1) {
+            throw new InvalidSeatException("Seats per Row must be at least 1");
+        }
         this.totalRows = totalRows;
         this.seatsPerRow = seatsPerRow;
         this.seats = new ArrayList<>();
     }
 
     public List<Seat> getAllSeats() {
-        return seats;
+        return new ArrayList<>(seats);
     }
 
     public List<Seat> getSeatsByPerson(String name) {
@@ -55,7 +59,6 @@ public class ReservationService {
 
     public void reserveSeat(int row, int seat, String name) {
         validateSeatPosition(row, seat);
-        Seat.validateName(name);
 
         if (findSeat(row, seat) != null) {
             throw new SeatAlreadyTakenException("The Seat is already reserved.");
@@ -76,7 +79,9 @@ public class ReservationService {
     }
 
     public void cancelAllByPerson(String name) {
+        Seat.validateName(name);
 
+        seats.removeIf(s -> name.equals(s.getPersonName()));
     }
 
 }
